@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Adrian Perez-Gonzales: computer science student and music minor at Cal State LA. Explore software, data science, and music research projects.">
+  <title>Adrian Perez-Gonzales | Portfolio</title>
+  <style>
+    :root { color-scheme: light; --paper:#f8f7f3; --card:#fff; --ink:#192f30; --muted:#526465; --accent:#21665a; --line:#d9e0d9; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:24px; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.7 system-ui,sans-serif; }
+    a { color:var(--accent); text-underline-offset:4px; }
+    a:hover { text-decoration-thickness:3px; }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }
+    .wrap { width:min(1040px, 90%); margin:auto; }
+    .skip { position:absolute; top:-80px; padding:10px; background:var(--card); }
+    .skip:focus { top:10px; }
+    header { border-bottom:1px solid var(--line); }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:24px; padding:22px 0; flex-wrap:wrap; }
+    .brand { font-weight:750; text-decoration:none; color:var(--ink); }
+    .nav-links { display:flex; gap:24px; flex-wrap:wrap; }
+    .nav-links a { color:var(--ink); font-size:.9rem; }
+    .hero { padding:90px 0 72px; max-width:800px; }
+    .eyebrow { color:var(--accent); font-size:.78rem; text-transform:uppercase; letter-spacing:.15em; font-weight:750; }
+    h1 { font-size:clamp(2.8rem,7vw,5rem); line-height:1.1; letter-spacing:-.05em; margin:20px 0; overflow-wrap:anywhere; }
+    .intro { font-size:1.25rem; color:var(--muted); max-width:650px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .button { display:inline-block; border:1px solid var(--accent); border-radius:6px; padding:10px 19px; text-decoration:none; font-weight:650; }
+    .primary { background:var(--accent); color:white; }
+    section { padding:48px 0; border-top:1px solid var(--line); }
+    h2 { font-size:2rem; line-height:1.2; letter-spacing:-.03em; margin:0 0 20px; }
+    h3 { line-height:1.3; font-size:1.35rem; margin:12px 0 16px; }
+    p { margin:0 0 16px; }
+    .bio { max-width:780px; white-space:pre-line; }
+    .muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:28px; }
+    article { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:28px; overflow-wrap:anywhere; }
+    .number { color:var(--accent); font-size:.8rem; font-weight:700; letter-spacing:.1em; }
+    dl { margin:0; }
+    dt { font-weight:700; font-size:.85rem; margin-top:16px; }
+    dd { margin:3px 0 0; color:var(--muted); }
+    .project-image { width:100%; height:auto; border-radius:6px; margin:16px 0; }
+    .project-link { display:inline-block; margin-top:20px; font-weight:650; }
+    .resources { display:flex; gap:20px; flex-wrap:wrap; }
+    .resource { flex:1 1 280px; }
+    .placeholder { color:var(--muted); font-size:.9rem; }
+    footer { padding:34px 0; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
+    @media(max-width:650px) { .grid { grid-template-columns:1fr; } .hero { padding:56px 0; } article { padding:22px; } .nav-links { gap:16px; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#main" id="brand">Adrian Perez-Gonzales</a>
+      <div class="nav-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#connect">Resume &amp; LinkedIn</a></div>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <div class="hero">
+      <p class="eyebrow">Personal portfolio</p>
+      <h1 id="name">Adrian Perez-Gonzales</h1>
+      <p class="intro" id="intro">Computer science student and music minor at Cal State LA, exploring software development, data science, and the connections between technology, music, and learning.</p>
+      <div class="actions"><a class="button primary" href="#projects">Explore my work</a><a class="button" href="#connect">Resume &amp; LinkedIn</a></div>
+    </div>
+    <section id="about" aria-labelledby="about-title">
+      <p class="eyebrow">01 / Background</p>
+      <h2 id="about-title">About me</h2>
+      <p class="bio" id="bio">I’m pursuing a B.S. in Computer Science with a minor in Music at California State University, Los Angeles, with graduation expected in May 2028. My experience spans academic support, student services, and technical projects using tools such as Python, Java, and SQL. At Cal State LA’s Center for Academic Success, I support scheduling, data management, and students’ access to academic resources. My projects bring together interests in accessible study tools, music data analysis, and cultural research. I’m interested in creating useful software and using data to better understand real-world questions.</p>
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <p class="eyebrow">02 / Selected work</p>
+      <h2 id="projects-title">Projects</h2>
+      <p class="muted">A closer look at my contributions, process, and results.</p>
+      <noscript><p>Please enable JavaScript to see the project cards.</p></noscript>
+      <div class="grid" id="project-grid"></div>
+    </section>
+    <section id="connect" aria-labelledby="connect-title">
+      <p class="eyebrow">03 / Next steps</p>
+      <h2 id="connect-title">Resume &amp; LinkedIn</h2>
+      <div class="resources">
+        <div class="resource"><h3>My resume</h3><p class="muted">My education, experience, and skills.</p><div id="resume-link"><p class="placeholder">[Add your current resume.]</p></div></div>
+        <div class="resource"><h3>Let’s connect</h3><p class="muted">Find my professional profile on LinkedIn.</p><div id="linkedin-link"><p class="placeholder">[Add your LinkedIn profile URL.]</p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> <span id="footer-name">Adrian Perez-Gonzales</span></div></footer>
+  <script>
+    // PERSONALIZE HERE. Replace bracketed text with your real information.
+    // Keep quotes around text. Use double quotes if your text contains apostrophes.
+    const profile = {
+      "name": "Adrian Perez-Gonzales",
+      "intro": "Computer science student and music minor at Cal State LA, exploring software development, data science, and the connections between technology, music, and learning.",
+      "bio": "I’m pursuing a B.S. in Computer Science with a minor in Music at California State University, Los Angeles, with graduation expected in May 2028. My experience spans academic support, student services, and technical projects using tools such as Python, Java, and SQL. At Cal State LA’s Center for Academic Success, I support scheduling, data management, and students’ access to academic resources. My projects bring together interests in accessible study tools, music data analysis, and cultural research. I’m interested in creating useful software and using data to better understand real-world questions.",
+      "resumeUrl": "./resume.pdf",
+      "linkedinUrl": "https://www.linkedin.com/in/adrian-perez-gonzales/",
+      "projects": [
+            {
+                  "title": "Mariachi: The Living World Music",
+                  "overview": "An academic research project examining how mariachi’s musical features, performance traditions, and community participation communicate Mexican cultural identity.",
+                  "contribution": "Researched published scholarship, participated as a student musician in Cal State LA’s December 2026 winter performance, and interviewed ensemble director Cynthia Reifler-Flores and a fellow student. Connected firsthand observations with historical and cultural analysis.",
+                  "tools": "Qualitative research, interviews, participant observation, musical analysis, source synthesis, and academic writing.",
+                  "result": "Produced a research paper connecting rhythm, instrumentation, clothing, dance, oral instruction, and audience participation with cultural identity and belonging.",
+                  "url": "./mariachi-research.pdf",
+                  "image": "",
+                  "imageAlt": ""
+            },
+            {
+                  "title": "Study Application — In Development",
+                  "overview": "An Anki-inspired study environment intended to bring PDF source material, note-card creation, and a testing suite into one accessible workflow.",
+                  "contribution": "Developing the study environment with an accessibility-first approach, using Claude as a development collaborator. The project began in May 2026 and is listed as ongoing on my resume.",
+                  "tools": "Application development, study-workflow design, accessibility-focused design, and AI-assisted development with Claude. [Add the app’s actual programming languages and framework.]",
+                  "result": "In development. The design goal is to let a learner begin a comprehensive study session in under five minutes; this is a target, not a measured outcome. [Add current working features and a screenshot, repository, or demo.]",
+                  "url": "",
+                  "image": "",
+                  "imageAlt": ""
+            },
+            {
+                  "title": "Music Genre Recognition & Clustering",
+                  "overview": "A data science project comparing five classifiers on GTZAN audio-feature tables across ten genres, using 57 numerical predictors and comparing 30-second summaries with predictions aggregated from 3-second excerpts.",
+                  "contribution": "Prepared the feature tables, grouped validation folds by source recording, compared scaling and feature groups, tuned classifiers, and analyzed errors. Used K-means and PCA to investigate audio similarity without genre labels during cluster fitting.",
+                  "tools": "Python, Jupyter Notebook, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, cross-validation, classification, K-means, and PCA.",
+                  "result": "The highest observed recording-level accuracy was 79.5% for random forest after averaging excerpt predictions across 200 test recordings (macro F1: 0.790). This exploratory benchmark has duplicate-feature overlap and no independent confirmation; it does not establish general performance on new music.",
+                  "url": "./music-genre-report.pdf",
+                  "image": "",
+                  "imageAlt": ""
+            }
+      ]
+};
+
+    // DISPLAY LOGIC. No changes needed below this line.
+    function textElement(tag, value, className) {
+      const element = document.createElement(tag);
+      element.textContent = value;
+      if (className) element.className = className;
+      return element;
+    }
+    function validUrl(value) {
+      if (!value || !value.trim()) return false;
+      if (value.startsWith('./') && !value.includes(':')) return true;
+      try { return new URL(value).protocol === 'https:'; } catch { return false; }
+    }
+    function linkElement(url, label, className) {
+      const link = textElement('a', label, className);
+      link.href = url;
+      return link;
+    }
+    document.title = profile.name + ' | Portfolio';
+    for (const id of ['name', 'brand', 'footer-name']) document.getElementById(id).textContent = profile.name;
+    document.getElementById('intro').textContent = profile.intro;
+    document.getElementById('bio').textContent = profile.bio;
+    document.getElementById('year').textContent = new Date().getFullYear();
+    if (validUrl(profile.resumeUrl)) document.getElementById('resume-link').replaceChildren(linkElement(profile.resumeUrl, 'View resume (PDF or document)', 'button'));
+    if (validUrl(profile.linkedinUrl)) document.getElementById('linkedin-link').replaceChildren(linkElement(profile.linkedinUrl, 'Visit my LinkedIn', 'button'));
+    profile.projects.forEach((project, index) => {
+      const card = document.createElement('article');
+      card.append(textElement('span', String(index + 1).padStart(2, '0'), 'number'), textElement('h3', project.title));
+      if (validUrl(project.image)) {
+        const image = document.createElement('img');
+        image.src = project.image;
+        image.alt = project.imageAlt || '';
+        image.loading = 'lazy';
+        image.className = 'project-image';
+        card.append(image);
+      }
+      const details = document.createElement('dl');
+      for (const [label, value] of [['The project', project.overview], ['My contribution', project.contribution], ['Skills & tools', project.tools], ['Result', project.result]]) {
+        details.append(textElement('dt', label), textElement('dd', value));
+      }
+      card.append(details);
+      if (validUrl(project.url)) card.append(linkElement(project.url, 'View project: ' + project.title, 'project-link'));
+      document.getElementById('project-grid').append(card);
+    });
+  </script>
+</body>
+</html>
